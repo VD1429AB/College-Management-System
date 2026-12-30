@@ -1,0 +1,19 @@
+Student ID: 101
+Name: Arun
+Course: BCA
+
+Student ID: 102
+Name: Priya
+Course: BSc
+
+Student ID: 103
+Name: Karthik
+Course: BCA
+
+Student ID: 104
+Name: Divya
+Course: BCom
+
+Student ID: 105
+Name: Rahul
+Course: BSc

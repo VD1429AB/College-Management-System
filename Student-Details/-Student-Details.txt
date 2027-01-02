@@ -1,0 +1,32 @@
+COLLEGE MANAGEMENT SYSTEM
+STUDENT DETAILS
+
+1. Student ID: 101
+   Name: Arun
+   Subject 1: 85
+   Subject 2: 78
+   Subject 3: 90
+
+2. Student ID: 102
+   Name: Priya
+   Subject 1: 92
+   Subject 2: 88
+   Subject 3: 95
+
+3. Student ID: 103
+   Name: Karthik
+   Subject 1: 76
+   Subject 2: 80
+   Subject 3: 82
+
+4. Student ID: 104
+   Name: Divya
+   Subject 1: 89
+   Subject 2: 91
+   Subject 3: 87
+
+5. Student ID: 105
+   Name: Rahul
+   Subject 1: 70
+   Subject 2: 75
+   Subject 3: 80

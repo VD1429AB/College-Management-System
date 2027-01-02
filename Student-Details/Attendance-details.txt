@@ -1,0 +1,22 @@
+COLLEGE MANAGEMENT SYSTEM
+STUDENT ATTENDANCE DETAILS
+
+1. Student ID: 101
+   Name: Arun
+   Attendance: 90%
+
+2. Student ID: 102
+   Name: Priya
+   Attendance: 95%
+
+3. Student ID: 103
+   Name: Karthik
+   Attendance: 85%
+
+4. Student ID: 104
+   Name: Divya
+   Attendance: 92%
+
+5. Student ID: 105
+   Name: Rahul
+   Attendance: 80%
